@@ -4,9 +4,9 @@
 from pathlib import Path
 
 SENTENCE = (
-    "Give the daily check-in a streak badge that levels up after 7 consecutive days "
-    "and auto-mints a commemorative badge copy at each new level, so a visible streak "
-    "becomes worth protecting and every level produces another mint."
+    "Mint a badge for each 7-day daily check-in streak, with rarer tiers at 30 and "
+    "365 days, so the profile shows the next badge deadline and users check in daily "
+    "to protect their streak and earn the next mint."
 )
 
 
